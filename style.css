@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background-color: #dff4ff;
+  color: #1f2d3d;
+}
+
+.hero {
+  background-image: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80");
+  background-size: cover;
+  background-position: center;
+  height: 220px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-text {
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 20px 30px;
+  border: 2px solid #7fc8f8;
+  text-align: center;
+}
+
+.hero-text h1 {
+  margin: 0 0 10px 0;
+}
+
+.container {
+  width: 85%;
+  max-width: 900px;
+  margin: 30px auto;
+}
+
+.card {
+  background-color: white;
+  margin-bottom: 25px;
+  padding: 20px;
+  border: 2px solid #9ed8f5;
+}
+
+.about {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.text {
+  flex: 1;
+}
+
+.photo-box img {
+  border: 3px solid #7fc8f8;
+  object-fit: cover;
+}
+
+.interest-list {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.item {
+  background-color: #eaf8ff;
+  padding: 12px 18px;
+  border: 1px solid #7fc8f8;
+}
+
+a {
+  color: #1b5e8a;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #ff6b6b;
+  text-decoration: underline;
+}
